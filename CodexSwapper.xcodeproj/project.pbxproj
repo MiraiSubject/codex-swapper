@@ -12,7 +12,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		ABCDEF000000000000000008 /* CodexSwapMenubar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CodexSwapMenubar.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		ABCDEF000000000000000008 /* CodexSwapper.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CodexSwapper.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		ABCDEF000000000000000009 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
 		ABCDEF00000000000000000A /* info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = info.plist; sourceTree = "<group>"; };
 		ABCDEF00000000000000000B /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = System/Library/Frameworks/Cocoa.framework; sourceTree = SDKROOT; };
@@ -43,7 +43,7 @@
 		ABCDEF000000000000000004 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				ABCDEF000000000000000008 /* CodexSwapMenubar.app */,
+				ABCDEF000000000000000008 /* CodexSwapper.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -67,9 +67,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		ABCDEF000000000000000002 /* CodexSwapMenubar */ = {
+		ABCDEF000000000000000002 /* CodexSwapper */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = ABCDEF000000000000000012 /* Build configuration list for PBXNativeTarget "CodexSwapMenubar" */;
+			buildConfigurationList = ABCDEF000000000000000012 /* Build configuration list for PBXNativeTarget "CodexSwapper" */;
 			buildPhases = (
 				ABCDEF00000000000000000E /* Sources */,
 				ABCDEF00000000000000000F /* Frameworks */,
@@ -79,9 +79,9 @@
 			);
 			dependencies = (
 			);
-			name = CodexSwapMenubar;
-			productName = CodexSwapMenubar;
-			productReference = ABCDEF000000000000000008 /* CodexSwapMenubar.app */;
+			name = CodexSwapper;
+			productName = CodexSwapper;
+			productReference = ABCDEF000000000000000008 /* CodexSwapper.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -99,7 +99,7 @@
 					};
 				};
 			};
-			buildConfigurationList = ABCDEF000000000000000011 /* Build configuration list for PBXProject "CodexSwapMenubar" */;
+			buildConfigurationList = ABCDEF000000000000000011 /* Build configuration list for PBXProject "CodexSwapper" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -112,7 +112,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				ABCDEF000000000000000002 /* CodexSwapMenubar */,
+				ABCDEF000000000000000002 /* CodexSwapper */,
 			);
 		};
 /* End PBXProject section */
@@ -253,7 +253,7 @@
 				MACOSX_DEPLOYMENT_TARGET = 13.0;
 				MARKETING_VERSION = 1.0;
 				OTHER_SWIFT_FLAGS = "$(inherited) -parse-as-library";
-				PRODUCT_BUNDLE_IDENTIFIER = "works.kanojo.codex-swapper";
+				PRODUCT_BUNDLE_IDENTIFIER = "works.kanojo.codexswapper";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = macosx;
 				SWIFT_VERSION = 5.0;
@@ -280,7 +280,7 @@
 				MACOSX_DEPLOYMENT_TARGET = 13.0;
 				MARKETING_VERSION = 1.0;
 				OTHER_SWIFT_FLAGS = "$(inherited) -parse-as-library";
-				PRODUCT_BUNDLE_IDENTIFIER = "works.kanojo.codex-swapper";
+				PRODUCT_BUNDLE_IDENTIFIER = "works.kanojo.codexswapper";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = macosx;
 				SWIFT_COMPILATION_MODE = wholemodule;
@@ -292,7 +292,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		ABCDEF000000000000000011 /* Build configuration list for PBXProject "CodexSwapMenubar" */ = {
+		ABCDEF000000000000000011 /* Build configuration list for PBXProject "CodexSwapper" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				ABCDEF000000000000000013 /* Debug */,
@@ -301,7 +301,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		ABCDEF000000000000000012 /* Build configuration list for PBXNativeTarget "CodexSwapMenubar" */ = {
+		ABCDEF000000000000000012 /* Build configuration list for PBXNativeTarget "CodexSwapper" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				ABCDEF000000000000000015 /* Debug */,

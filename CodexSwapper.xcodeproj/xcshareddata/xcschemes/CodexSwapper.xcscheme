@@ -16,9 +16,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "ABCDEF000000000000000002"
-               BuildableName = "CodexSwapMenubar.app"
-               BlueprintName = "CodexSwapMenubar"
-               ReferencedContainer = "container:CodexSwapMenubar.xcodeproj">
+               BuildableName = "CodexSwapper.app"
+               BlueprintName = "CodexSwapper"
+               ReferencedContainer = "container:CodexSwapper.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -45,9 +45,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "ABCDEF000000000000000002"
-            BuildableName = "CodexSwapMenubar.app"
-            BlueprintName = "CodexSwapMenubar"
-            ReferencedContainer = "container:CodexSwapMenubar.xcodeproj">
+            BuildableName = "CodexSwapper.app"
+            BlueprintName = "CodexSwapper"
+            ReferencedContainer = "container:CodexSwapper.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -62,9 +62,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "ABCDEF000000000000000002"
-            BuildableName = "CodexSwapMenubar.app"
-            BlueprintName = "CodexSwapMenubar"
-            ReferencedContainer = "container:CodexSwapMenubar.xcodeproj">
+            BuildableName = "CodexSwapper.app"
+            BlueprintName = "CodexSwapper"
+            ReferencedContainer = "container:CodexSwapper.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

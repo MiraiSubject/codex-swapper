@@ -58,7 +58,7 @@ final class ProfileStore {
     init() {
         codexHome = URL(fileURLWithPath: NSHomeDirectory()).appendingPathComponent(".codex", isDirectory: true)
         let appSupportBase = fileManager.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0]
-        supportDir = appSupportBase.appendingPathComponent("CodexSwapMenubar", isDirectory: true)
+        supportDir = appSupportBase.appendingPathComponent("CodexSwapper", isDirectory: true)
     }
 
     func ensureDirectories() throws {
@@ -305,7 +305,7 @@ struct MenuPanelView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
             HStack(alignment: .center) {
-                Text("Codex Swapper")
+                Text("CodexSwapper")
                     .font(.footnote)
             }
             
@@ -378,11 +378,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 }
 
 @main
-struct CodexSwapMenubarApp: App {
+struct CodexSwapperApp: App {
     @NSApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
 
     var body: some Scene {
-        MenuBarExtra("Codex Swap", systemImage: "arrow.left.arrow.right.circle") {
+        MenuBarExtra("CodexSwapper", systemImage: "arrow.left.arrow.right.circle") {
             MenuPanelView()
         }
         .menuBarExtraStyle(.window)
