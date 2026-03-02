@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:codex-swap}",
+            "name": "Debug CodexSwapMenubar",
+            "target": "CodexSwapMenubar",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug CodexSwapMenubar"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:codex-swap}",
+            "name": "Release CodexSwapMenubar",
+            "target": "CodexSwapMenubar",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release CodexSwapMenubar"
+        }
+    ]
+}
