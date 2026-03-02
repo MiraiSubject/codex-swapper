@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# SwiftPM
+.build/
+.swiftpm/configuration/
+.swiftpm/security/
+.swiftpm/xcode/
+
+# Xcode
+DerivedData/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+.app
+
+
+# Local app artifacts
+dist/
